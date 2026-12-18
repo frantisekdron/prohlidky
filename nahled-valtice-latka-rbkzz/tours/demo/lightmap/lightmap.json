@@ -1,0 +1,1142 @@
+{
+ "version": 1,
+ "encoding": {
+  "type": "pow",
+  "gamma": 2.2,
+  "scale": 1.7857
+ },
+ "exposure": 4.6144,
+ "variants": [
+  {
+   "key": "1aa3912f",
+   "atlas": {
+    "high": "lightmap-1aa3912f-2048.jpg",
+    "low": "lightmap-1aa3912f-1024.jpg"
+   },
+   "uv": "lightmap-1aa3912f-uv.bin",
+   "meshes": [
+    {
+     "name": "shell-larch@1pp",
+     "verts": 92,
+     "tris": 46,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-plasterFacade@1pp",
+     "verts": 88,
+     "tris": 44,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-wallTop@1pp",
+     "verts": 76,
+     "tris": 38,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-plaster@1pp",
+     "verts": 228,
+     "tris": 130,
+     "extra": 8,
+     "remap": 10
+    },
+    {
+     "name": "shell-tiles@1pp",
+     "verts": 80,
+     "tris": 40,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-plasterNeutral@1pp",
+     "verts": 28,
+     "tris": 16,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-oakGreige@1pp",
+     "verts": 390,
+     "tris": 176,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-paving@1pp",
+     "verts": 4,
+     "tris": 2,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-grass@1pp",
+     "verts": 6,
+     "tris": 4,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-stone@1pp",
+     "verts": 40,
+     "tris": 20,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-wood@1pp",
+     "verts": 384,
+     "tris": 192,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-lacquer@1pp",
+     "verts": 384,
+     "tris": 192,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-paint@1pp",
+     "verts": 2560,
+     "tris": 1894,
+     "extra": 276,
+     "remap": 413
+    },
+    {
+     "name": "shell-ceiling@1pp",
+     "verts": 450,
+     "tris": 297,
+     "extra": 34,
+     "remap": 39
+    },
+    {
+     "name": "shell-plasterFacade@1np",
+     "verts": 60,
+     "tris": 30,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-wallTop@1np",
+     "verts": 100,
+     "tris": 50,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-plaster@1np",
+     "verts": 416,
+     "tris": 228,
+     "extra": 2,
+     "remap": 2
+    },
+    {
+     "name": "shell-larch@1np",
+     "verts": 76,
+     "tris": 38,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-tiles@1np",
+     "verts": 44,
+     "tris": 24,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-oakGreige@1np",
+     "verts": 378,
+     "tris": 164,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-wood@1np",
+     "verts": 984,
+     "tris": 492,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-lacquer@1np",
+     "verts": 792,
+     "tris": 396,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-ceiling@1np",
+     "verts": 204,
+     "tris": 90,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "furniture-ceramic@1pp",
+     "verts": 2335,
+     "tris": 3240,
+     "extra": 152,
+     "remap": 381
+    },
+    {
+     "name": "furniture-paint@1pp",
+     "verts": 48,
+     "tris": 24,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "furniture-ceramic@1np",
+     "verts": 1355,
+     "tris": 1948,
+     "extra": 251,
+     "remap": 521
+    },
+    {
+     "name": "furniture-paint@1np",
+     "verts": 48,
+     "tris": 24,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-terasa-1",
+     "verts": 144,
+     "tris": 72,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-out-dv-terasa-1",
+     "verts": 72,
+     "tris": 36,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-terasa-2",
+     "verts": 144,
+     "tris": 72,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-out-dv-terasa-2",
+     "verts": 72,
+     "tris": 36,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-sklad",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-technicka",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-koupelna",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-vstup",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-pokoj-12",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-pokoj-13",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-wc",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-pokoj-10",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    }
+   ],
+   "sunIndirect": {
+    "atlas": "lightmap-1aa3912f-sun-512.jpg",
+    "size": 512
+   },
+   "state": {
+    "furnished": false,
+    "edits": []
+   }
+  },
+  {
+   "key": "86d5c888",
+   "atlas": {
+    "high": "lightmap-86d5c888-2048.jpg",
+    "low": "lightmap-86d5c888-1024.jpg"
+   },
+   "uv": "lightmap-86d5c888-uv.bin",
+   "meshes": [
+    {
+     "name": "shell-larch@1pp",
+     "verts": 92,
+     "tris": 46,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-plasterFacade@1pp",
+     "verts": 88,
+     "tris": 44,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-wallTop@1pp",
+     "verts": 76,
+     "tris": 38,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-plaster@1pp",
+     "verts": 228,
+     "tris": 130,
+     "extra": 8,
+     "remap": 10
+    },
+    {
+     "name": "shell-tiles@1pp",
+     "verts": 80,
+     "tris": 40,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-plasterNeutral@1pp",
+     "verts": 28,
+     "tris": 16,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-oakGreige@1pp",
+     "verts": 390,
+     "tris": 176,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-paving@1pp",
+     "verts": 4,
+     "tris": 2,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-grass@1pp",
+     "verts": 6,
+     "tris": 4,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-stone@1pp",
+     "verts": 40,
+     "tris": 20,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-wood@1pp",
+     "verts": 384,
+     "tris": 192,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-lacquer@1pp",
+     "verts": 384,
+     "tris": 192,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-paint@1pp",
+     "verts": 2560,
+     "tris": 1894,
+     "extra": 276,
+     "remap": 413
+    },
+    {
+     "name": "shell-ceiling@1pp",
+     "verts": 450,
+     "tris": 297,
+     "extra": 34,
+     "remap": 39
+    },
+    {
+     "name": "shell-plasterFacade@1np",
+     "verts": 60,
+     "tris": 30,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-wallTop@1np",
+     "verts": 100,
+     "tris": 50,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-plaster@1np",
+     "verts": 416,
+     "tris": 228,
+     "extra": 2,
+     "remap": 2
+    },
+    {
+     "name": "shell-larch@1np",
+     "verts": 76,
+     "tris": 38,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-tiles@1np",
+     "verts": 44,
+     "tris": 24,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-oakGreige@1np",
+     "verts": 378,
+     "tris": 164,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-wood@1np",
+     "verts": 984,
+     "tris": 492,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-lacquer@1np",
+     "verts": 792,
+     "tris": 396,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "shell-ceiling@1np",
+     "verts": 204,
+     "tris": 90,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "furniture-ceramic@1pp",
+     "verts": 2335,
+     "tris": 3240,
+     "extra": 152,
+     "remap": 381
+    },
+    {
+     "name": "furniture-paint@1pp",
+     "verts": 48,
+     "tris": 24,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "furniture-ceramic@1np",
+     "verts": 1355,
+     "tris": 1948,
+     "extra": 251,
+     "remap": 521
+    },
+    {
+     "name": "furniture-paint@1np",
+     "verts": 48,
+     "tris": 24,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "furnishing-wood@1pp",
+     "verts": 20438,
+     "tris": 27360,
+     "extra": 6902,
+     "remap": 11859
+    },
+    {
+     "name": "furnishing-ceramic@1pp",
+     "verts": 1436,
+     "tris": 1736,
+     "extra": 457,
+     "remap": 766
+    },
+    {
+     "name": "furnishing-paint@1pp",
+     "verts": 2847,
+     "tris": 1668,
+     "extra": 134,
+     "remap": 284
+    },
+    {
+     "name": "furnishing-foliage@1pp",
+     "verts": 2047,
+     "tris": 1992,
+     "extra": 2369,
+     "remap": 2884
+    },
+    {
+     "name": "furnishing-fdx:weave@1pp",
+     "verts": 848,
+     "tris": 1136,
+     "extra": 316,
+     "remap": 514
+    },
+    {
+     "name": "furnishing-screen@1pp",
+     "verts": 535,
+     "tris": 612,
+     "extra": 152,
+     "remap": 264
+    },
+    {
+     "name": "furnishing-wood@1np",
+     "verts": 3725,
+     "tris": 5100,
+     "extra": 63,
+     "remap": 134
+    },
+    {
+     "name": "furnishing-ceramic@1np",
+     "verts": 727,
+     "tris": 908,
+     "extra": 251,
+     "remap": 415
+    },
+    {
+     "name": "furnishing-paint@1np",
+     "verts": 608,
+     "tris": 304,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "furnishing-fdx:weave@1np",
+     "verts": 1250,
+     "tris": 1520,
+     "extra": 302,
+     "remap": 496
+    },
+    {
+     "name": "furnishing-screen@1np",
+     "verts": 48,
+     "tris": 24,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "furnishing-foliage@1np",
+     "verts": 151,
+     "tris": 200,
+     "extra": 110,
+     "remap": 198
+    },
+    {
+     "name": "door-frame-dv-terasa-1",
+     "verts": 144,
+     "tris": 72,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-out-dv-terasa-1",
+     "verts": 72,
+     "tris": 36,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-terasa-2",
+     "verts": 144,
+     "tris": 72,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-out-dv-terasa-2",
+     "verts": 72,
+     "tris": 36,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-sklad",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-technicka",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-koupelna",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-vstup",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-pokoj-12",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-pokoj-13",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-wc",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "door-frame-dv-pokoj-10",
+     "verts": 216,
+     "tris": 108,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    },
+    {
+     "name": "(bez jména)",
+     "verts": 24,
+     "tris": 12,
+     "extra": 0,
+     "remap": 0
+    }
+   ],
+   "vertex": {
+    "data": "lightmap-86d5c888-vi.bin",
+    "meshes": [
+     {
+      "name": "furnishing-fabric@1pp",
+      "verts": 3374,
+      "tris": 4652
+     },
+     {
+      "name": "furnishing-fabric@1np",
+      "verts": 1848,
+      "tris": 3200
+     },
+     {
+      "name": "potted_plant_02_dirt",
+      "verts": 16977,
+      "tris": 21572
+     },
+     {
+      "name": "potted_plant_02_pot",
+      "verts": 1247,
+      "tris": 2072
+     },
+     {
+      "name": "potted_plant_04_dirt",
+      "verts": 320,
+      "tris": 411
+     },
+     {
+      "name": "potted_plant_04_ground",
+      "verts": 847,
+      "tris": 1380
+     },
+     {
+      "name": "potted_plant_04_plant",
+      "verts": 2241,
+      "tris": 3394
+     },
+     {
+      "name": "potted_plant_04_pot",
+      "verts": 2492,
+      "tris": 3744
+     },
+     {
+      "name": "postel-matrace",
+      "verts": 4142,
+      "tris": 7544
+     },
+     {
+      "name": "postel-perina",
+      "verts": 7700,
+      "tris": 15058
+     },
+     {
+      "name": "postel-pled",
+      "verts": 4087,
+      "tris": 7880
+     },
+     {
+      "name": "postel-polstare",
+      "verts": 3246,
+      "tris": 5912
+     },
+     {
+      "name": "postel-polstarky",
+      "verts": 3246,
+      "tris": 5912
+     },
+     {
+      "name": "postel-ram",
+      "verts": 11422,
+      "tris": 19584
+     },
+     {
+      "name": "sedacka-rohova-r-bez-pledu-korpus",
+      "verts": 8316,
+      "tris": 14352
+     },
+     {
+      "name": "sedacka-rohova-r-bez-pledu-nohy",
+      "verts": 504,
+      "tris": 312
+     },
+     {
+      "name": "sedacka-rohova-r-bez-pledu-operaky",
+      "verts": 5560,
+      "tris": 9504
+     },
+     {
+      "name": "sedacka-rohova-r-bez-pledu-polstarky_1",
+      "verts": 3246,
+      "tris": 5912
+     },
+     {
+      "name": "sedacka-rohova-r-bez-pledu-polstarky_2",
+      "verts": 3246,
+      "tris": 5912
+     },
+     {
+      "name": "sedacka-rohova-r-bez-pledu-sedaky",
+      "verts": 8096,
+      "tris": 14240
+     },
+     {
+      "name": "potted_plant_01_pebbles",
+      "verts": 12274,
+      "tris": 14219
+     },
+     {
+      "name": "potted_plant_01_pot",
+      "verts": 1079,
+      "tris": 1359
+     },
+     {
+      "name": "potted_plant_01_stem",
+      "verts": 1336,
+      "tris": 1751
+     },
+     {
+      "name": "postel-matrace",
+      "verts": 2670,
+      "tris": 4728
+     },
+     {
+      "name": "postel-perina",
+      "verts": 4994,
+      "tris": 9712
+     },
+     {
+      "name": "postel-pled",
+      "verts": 2897,
+      "tris": 5568
+     },
+     {
+      "name": "postel-polstare",
+      "verts": 3246,
+      "tris": 5912
+     },
+     {
+      "name": "postel-polstarky",
+      "verts": 3246,
+      "tris": 5912
+     },
+     {
+      "name": "postel-ram",
+      "verts": 6940,
+      "tris": 11696
+     },
+     {
+      "name": "postel-matrace",
+      "verts": 2670,
+      "tris": 4728
+     },
+     {
+      "name": "postel-perina",
+      "verts": 4420,
+      "tris": 8578
+     },
+     {
+      "name": "postel-pled",
+      "verts": 2337,
+      "tris": 4480
+     },
+     {
+      "name": "postel-polstare",
+      "verts": 3246,
+      "tris": 5912
+     },
+     {
+      "name": "postel-polstarky",
+      "verts": 3246,
+      "tris": 5912
+     },
+     {
+      "name": "postel-ram",
+      "verts": 6940,
+      "tris": 11696
+     },
+     {
+      "name": "potted_plant_01_pebbles",
+      "verts": 12274,
+      "tris": 14219
+     },
+     {
+      "name": "potted_plant_01_pot",
+      "verts": 1079,
+      "tris": 1359
+     },
+     {
+      "name": "potted_plant_01_stem",
+      "verts": 1336,
+      "tris": 1751
+     }
+    ]
+   },
+   "sunIndirect": {
+    "atlas": "lightmap-86d5c888-sun-512.jpg",
+    "size": 512,
+    "vertex": "lightmap-86d5c888-vs.bin"
+   },
+   "state": {
+    "furnished": true,
+    "edits": []
+   }
+  }
+ ],
+ "doorLeaves": "dynamic",
+ "sun": 4.0,
+ "sunDirect": "live",
+ "sunIndirect": {
+  "dir": [
+   -0.9144890054533783,
+   0.34202014332566877,
+   -0.21617604044939928
+  ],
+  "sun": 4.0,
+  "color": [
+   1.0,
+   0.8446015119552612,
+   0.7181949019432068
+  ]
+ },
+ "note": "Cycles 2048² × 768 vzorků, slunce 4.0, obloha 0.85, lampy 10.0 W, hustota 41 texelů/m, 2026-12-18 00:52"
+}
